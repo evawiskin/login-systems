@@ -3,7 +3,7 @@
 $hostname = "localhost";
 $username = "root";
 $password = "";
-$dbname   = "user-login";
+$dbname   = "user-logins";
 
 $connection = mysqli_connect(
     $hostname,

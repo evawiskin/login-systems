@@ -27,3 +27,18 @@ body {
 
         button:hover {background: #005ea6; }
 
+        .login, .sign-up {
+            padding: 10px 20px;
+            white-space: 15px;
+            background: #00d494;
+            color: white;
+            border: none;
+            cursor: pointer;
+            text-decoration-color: black;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        .login:hover, .sign-up:hover {
+            background: #00d439;
+        }
